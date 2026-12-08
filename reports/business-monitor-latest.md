@@ -1,6 +1,6 @@
 # OCNJ Business Monitor
 
-Last automated check: **2026-12-01T03:30:18+00:00**
+Last automated check: **2026-12-08T02:45:45+00:00**
 
 ## Summary
 
